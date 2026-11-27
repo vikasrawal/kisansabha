@@ -1,0 +1,5 @@
+{{- /* Page content with /media/ and /files/ links pointed at their configured hosts. */ -}}
+{{- $c := string .Content }}
+{{- with site.Params.mediaBase }}{{ $c = replaceRE `(src|href|poster)="/media/` (printf `${1}="%s/media/` .) $c }}{{ end }}
+{{- with site.Params.filesBase }}{{ $c = replaceRE `(src|href)="/files/` (printf `${1}="%s/` .) $c }}{{ end }}
+{{- return ($c | safeHTML) }}

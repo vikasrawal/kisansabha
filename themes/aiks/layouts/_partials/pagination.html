@@ -1,0 +1,13 @@
+{{- $p := .Paginator }}
+{{- if gt $p.TotalPages 1 }}
+<nav class="pagination" aria-label="Pagination">
+  {{- with $p.Prev }}<a href="{{ .URL }}" rel="prev">&laquo; Newer</a>{{ end }}
+  {{- range $p.Pagers }}
+    {{- if or (eq .PageNumber 1) (eq .PageNumber $p.TotalPages) (and (ge .PageNumber (sub $p.PageNumber 2)) (le .PageNumber (add $p.PageNumber 2))) }}
+      {{- if eq .PageNumber $p.PageNumber }}<span class="current" aria-current="page">{{ .PageNumber }}</span>{{ else }}<a href="{{ .URL }}">{{ .PageNumber }}</a>{{ end }}
+    {{- else if or (eq .PageNumber (sub $p.PageNumber 3)) (eq .PageNumber (add $p.PageNumber 3)) }}<span class="gap">&hellip;</span>
+    {{- end }}
+  {{- end }}
+  {{- with $p.Next }}<a href="{{ .URL }}" rel="next">Older &raquo;</a>{{ end }}
+</nav>
+{{- end }}

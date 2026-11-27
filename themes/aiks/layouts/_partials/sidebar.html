@@ -1,0 +1,25 @@
+<aside class="sidebar">
+  <form class="sidebar-search" action="/search/" role="search">
+    <input type="search" name="q" placeholder="Search…" aria-label="Search">
+    <button type="submit">Search</button>
+  </form>
+  <section class="widget">
+    <h2 class="widget-title">Recent posts</h2>
+    <ul>{{ range first 6 (where site.RegularPages "Section" "posts") }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+  </section>
+  <section class="widget">
+    <h2 class="widget-title">Other views</h2>
+    <ul>{{ range site.Menus.sidebar }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}</ul>
+  </section>
+  <section class="widget">
+    <h2 class="widget-title">Fraternal organisations</h2>
+    <ul>{{ range site.Menus.fraternal }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}</ul>
+  </section>
+  <section class="widget">
+    <h2 class="widget-title">Follow AIKS</h2>
+    <ul>
+      <li><a href="{{ site.Params.facebook }}">Facebook</a></li>
+      <li><a href="{{ site.Params.twitter }}">X / Twitter</a></li>
+    </ul>
+  </section>
+</aside>

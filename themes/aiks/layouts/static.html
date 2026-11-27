@@ -1,0 +1,6 @@
+{{ define "main" }}
+{{ partial "page-header.html" (dict "title" .Title "crumbs" (slice (dict "name" .Title))) }}
+<div class="container narrow">
+  <article class="page-content entry">{{ partial "content.html" . }}</article>
+</div>
+{{ end }}

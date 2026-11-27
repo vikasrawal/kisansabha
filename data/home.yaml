@@ -1,0 +1,59 @@
+# Homepage blocks, mirrored from the WordPress "New Homepage" layout.
+hero:
+  desktop: /media/2023/04/WhatsApp-Image-2023-04-05-at-15.39.57a.jpg
+  mobile: /media/2022/12/26.jpg
+  alt: All India Kisan Sabha
+about: >-
+  All India Kisan Sabha (AIKS) is the largest peasant organisation of India with
+  1,53,28,361 members in 2024-25. We believe that a powerful agrarian movement has
+  to be built on alternative policies centred on the interests of the poor peasants
+  and agricultural workers, both of whom constitute the overwhelming majority of the
+  Indian peasantry. The AIKS is clear that only a thoroughgoing agrarian revolution
+  can truly solve the deep and growing crisis in Indian agriculture.
+updates_category: current
+press_category: press-releases
+video: https://www.youtube.com/embed/dvkwL79CfkA?start=3
+publications:
+  - img: /media/2022/12/apple.jpeg
+    url: https://mayday.leftword.com/catalog/product/view/id/22811
+    alt: Apple
+  - img: /media/2022/12/coffee_cover_final.png
+    url: https://mayday.leftword.com/catalog/product/view/id/22792
+    alt: Coffee
+  - img: /media/2022/01/Capture.jpg
+    url: /files/2022-01-Kisan-Sangharsh-Jan-Feb-2022-1.pdf
+    alt: Kisan Sangharsh, Jan-Feb 2022
+  - img: /media/2022/01/Frontmain1-1.jpg
+    url: /
+    alt: Publication
+  - img: /media/2022/01/admin-2.jpg
+    url: /files/2022-01-Peasants-Struggle-Jan-Feb-2022-Final-Full.pdf
+    alt: Peasant Struggle, Jan-Feb 2022
+  - img: /media/2022/01/admin-ajax-2.jpg
+    url: /files/2019-07-cooperativebook.pdf
+    alt: Cooperatives book
+  - img: /media/2022/01/admin-ajax-1-1.jpg
+    url: /files/2019-07-hannanbook.pdf
+    alt: Hannan Mollah book
+struggles:
+  - name: "Farmers' Movement 2020-21"
+    url: /category/farmer-movement-2020-21/
+  - name: Bhoomi Adhikar Andolan
+    url: /category/2017-00-land-struggles/
+  - name: Kisan Mukti March
+    url: /category/kisan-mukti-march/
+  - name: Jail Bharo Andolan 2018
+    url: /category/jail-bharo/
+  - name: "Maharashtra Farmers' Struggle"
+    url: /category/maharashtra-farmers-struggle/
+  - name: "Rajasthan Farmers' Struggle"
+    url: /category/rajasthan-kisan-struggle/
+units: >-
+  Kisan Sabha units exist across various states of India such as Rajasthan, Uttar
+  Pradesh, Punjab, Uttrakhand, Himachal Pradesh, Madhya Pradesh, Gujarat, Odisha,
+  Chattisgarh, Bihar, Jharkhand, West Bengal, Maharashtra, Karnataka, Tamil Nadu,
+  Telangana, Andhra Pradesh, Kerala, and more. Our central office is in New Delhi.
+office: >-
+  Our central office can be visited Monday to Friday between 11 AM and 4 PM.
+  You may call 011-23782890 for any enquiries.
+map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.2207279236804!2d77.2269243150824!3d28.62314598242157!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce395af0e7fcf%3A0x6a096eed356d1745!2sAll%20India%20Kisan%20Sabha!5e0!3m2!1sen!2sin!4v1641296791861!5m2!1sen!2sin"

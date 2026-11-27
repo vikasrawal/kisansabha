@@ -1,0 +1,5 @@
+{{- /* Resolve a single /media/ or /files/ path to its configured host. */ -}}
+{{- $u := . }}
+{{- if and (hasPrefix $u "/media/") site.Params.mediaBase }}{{ $u = printf "%s%s" site.Params.mediaBase $u }}{{ end }}
+{{- if and (hasPrefix $u "/files/") site.Params.filesBase }}{{ $u = printf "%s/%s" site.Params.filesBase (strings.TrimPrefix "/files/" $u) }}{{ end }}
+{{- return $u }}

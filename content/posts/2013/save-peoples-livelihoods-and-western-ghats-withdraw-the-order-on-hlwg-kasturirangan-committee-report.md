@@ -1,0 +1,32 @@
+---
+title: "Save People’s Livelihoods and Western Ghats: Withdraw the Order on HLWG (Kasturirangan Committee) Report"
+date: "2013-11-20T00:29:03+05:30"
+lastmod: "2026-09-29T22:56:10+05:30"
+slug: "save-peoples-livelihoods-and-western-ghats-withdraw-the-order-on-hlwg-kasturirangan-committee-report"
+aliases: ["/aiks/press-releases/save-peoples-livelihoods-and-western-ghats-withdraw-the-order-on-hlwg-kasturirangan-committee-report/"]
+author: "kisansabha"
+categories: ["press-releases"]
+summary: "20th November, 2013 The All India Kisan Sabha strongly condemns the office memorandum dated 16th November 2013 issued by the Ministry of Environment and Forest, accepting ‘in principle’ the High Level Working Group (HLWG) popularly known as the ‘Kasturirangan Committee’…"
+---
+
+20th November, 2013
+
+The All India Kisan Sabha strongly condemns the office memorandum dated 16th November 2013 issued by the Ministry of Environment and Forest, accepting ‘in principle’ the High Level Working Group (HLWG) popularly known as the ‘Kasturirangan Committee’ Report and restricting agricultural and basic developmental activities in 4156 villages in the Western Ghat region. We demand immediate withdrawal of the same. The authoritarian manner, in which the order was issued, without considering the objections and suggestions made by the peasants and various other sections of the people, is highly objectionable. The HLWG under the leadership of Dr.Kasturirangan, formed to “submit an Action Plan to implement the WGEEP (Western Ghat Ecological Expert Panel popularly known as the Madhav Gadgil Committee) Report in the most effective and holistic manner”, and also to examine the Report keeping in view the “needs and aspirations of the local and indigenous people” has failed to address the grievances raised by the peasants and other toiling sections living in Western Ghat region.
+
+In the context of the two Reports having contradictory recommendations, unilaterally choosing one over the other has only led to pitting precarious human livelihoods in the region against the ecological sensitive nature of the region as though people who have lived for generations in the region are wilful destroyers of the fragile ecosystem. Both the Reports ignore the fact that the people in these regions have been the most effective conservators and have coexisted with as well as actively protected the wildlife and biodiversity of the region. The Reports are at best a bureaucratic exercise without any democratic approach and is also not grounded on scientific assessment of the human-environment relationship in the region. AIKS demands that a scientific assessment by a broad-based Committee of social scientists, environmental experts, organisations of the peasantry and with adequate representation of the varied political opinions from the affected States be set up to look into the matter. Broad based consultations and public hearings with the people and all stake-holders must be held before arriving at a Comprehensive Plan for Protection of Fragile Ecosystems and Livelihoods.
+
+Unmindful of widespread protests the Ministry of Environment and Forests (MoEF) has now hastily initiated steps to operationalise Kasturirangan Committee’s recommendations declaring 4156 villages in six States (99 in Goa, 64 in Gujarat, 1576 in Karnataka, 123 in Kerala, 2159 in Maharashtra and 135 in Tamil Nadu) as Ecologically Sensitive Zones (ESZ) and thereby restricting agricultural and basic developmental activities in the region. The declaration of the ESZs, basing revenue villages as the demarcation, is also unscientific.
+
+The recommendations of the WGEEP on land use prohibiting use of land, for any purpose except for extension of village settlements for increasing populations, in the ESZ which have been endorsed by HLWG, is now by this order accepted by the Government of India. This will restrict even facilitation of basic amenities like hospitals and schools to the people of this most backward region. This is not at all acceptable. Restriction of agricultural activities by banning monoculture plantation which may include coffee, prohibiting chemical fertilisers, mandatory organic farming etc. are unacceptable. All these recommendations are now accepted by the Ministry by its order on 16th November hence the claim by Union Minister Smt. Jayanthi Natarajan that there is nothing in the order that adversely affects the farmers is baseless.
+
+While reiterating its deep commitment to the protection of environment, the AIKS rejects the approach of considering the environmental question demarcating it from humanity and civilization. Environmentally sound development cannot prohibit livelihood and economic options for the people of the region. In its recommendations, the WGEEP Report failed to address the socio economic aspects of the issue. Both the Reports did not study the impact of the degradation of environment in the life of various social sections. They failed to suggest fruitful solutions to protect life and crops of peasants by solving the man-animal conflicts in forest border areas, to conserve flora and fauna in protected area, and preserve paddy fields and water bodies in the entire Western Ghats.
+
+AIKS rejects the approach of categorising the peasantry at par with the mining and forest mafia as the destroyers of the environment. AIKS believes that peasants are always in the forefront in protecting the environment. The Government of India should understand that the support and conscious intervention of the local peasantry and local people are crucial for the protection of Western Ghats.
+
+The decision of the MoEF to accept the HLWG report in principle has led to widespread protest in these States. AIKS supports the agitations by the people against the anti-peasant, anti-people recommendations of both the Reports and calls upon all its units to join the protest actions.
+
+AIKS demands that the MoEF discuss with the peasant organisations and all others concerned and drop the anti-peasant, anti-people recommendations in both WGEEP and HLWG Reports and take a holistic approach and plan of action to protect the Western Ghats. The doubts and insecurities in the minds of people of the region have been created by the State and Central Governments and effective steps have to be taken to reassure the millions of people that their livelihood security will be ensured and genuine developmental activities in their habitats will be promoted.
+
+Sd/- Amra Ram, President
+
+Hannan Mollah, General Secretary

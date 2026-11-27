@@ -1,0 +1,10 @@
+<article class="card{{ if .Params.image }} has-image{{ end }}">
+  {{- with .Params.image }}
+  <a class="card-img" href="{{ $.RelPermalink }}"><img src="{{ partial "url.html" . }}" alt="" loading="lazy"></a>
+  {{- end }}
+  <div class="card-body">
+    <h2 class="card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{ partial "meta.html" . }}
+    <p class="card-excerpt">{{ .Summary | plainify | truncate 220 }}</p>
+  </div>
+</article>

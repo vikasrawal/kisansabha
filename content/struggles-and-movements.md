@@ -1,0 +1,18 @@
+---
+title: "Struggles and Movements"
+date: "2017-09-19T01:10:03+05:30"
+lastmod: "2017-09-19T02:34:33+05:30"
+layout: "static"
+---
+
+[![34thconferencerally](/media/2017/03/34thconferencerally.jpg "34thconferencerally")](/category/34th-conference/)
+
+[Communist Party of India (Marxist)](http://www.cpim.org "Communist Party of India (Marxist)")[AIKS, Maharashtra](http://kisanmaharashtra.blogspot.com/ "AIKS, Maharashtra")[Telangana State Rythu Sangham](https://telanganarythu.com/ "Telangana State Rythu Sangham")
+
+[Communist Party of India (Marxist)](https://www.cpim.org/ "Communist Party of India (Marxist)")[Agriculture in News](/agriculture-in-news/ "Agriculture in News")[35th Conference](/category/35thconference/ "35th Conference")
+
+[Struggles and Movements](/category/movements-and-struggles/)[Uttar Pradesh Kisan Struggles](/category/uttar-pradesh-kisan-struggles/ "Uttar Pradesh Kisan Struggles")[Uttar Kanya Kisan March](/category/uttar-kanya-kisan-march/ "Uttar Kanya Kisan March")[Tripura](/category/tripura/ "Tripura")[Struggle against 2020 Farm Bills](/category/struggle-against-2020-farm-bills/ "Struggle against 2020 Farm Bills")[Singur Kisan March](/category/singur-kisan-march/ "Singur Kisan March")[Mazdoor Kisan Sangharsh Rally](/category/sep-5-2018/ "Mazdoor Kisan Sangharsh Rally")[Mazdoor Kisan Sangharsh Rally: Media Gallery](/category/sep-5-2018-media-gallery/ "Mazdoor Kisan Sangharsh Rally: Media Gallery")[Rajasthan Kisan Struggle](/category/rajasthan-kisan-struggle/ "Rajasthan Kisan Struggle")[Maharashtra Farmers' Struggle](/category/maharashtra-farmers-struggle/ "Maharashtra Farmers' Struggle")[Kisan Mukti March](/category/kisan-mukti-march/ "Kisan Mukti March")[Jan Ekta Jan Adhikaar Andolan](/category/jan-ekta-jan-adhikaar-andolan/ "Jan Ekta Jan Adhikaar Andolan")[Jail Bharo 2018](/category/jail-bharo/ "Jail Bharo 2018")[Himachal Pradesh Kisan Struggle](/category/himachal-pradesh/ "Himachal Pradesh Kisan Struggle")[HaqKiAwaaz](/category/haqkiawaaz/ "HaqKiAwaaz")[Forest Rights Act](/category/forest-rights-act/ "Forest Rights Act")[Struggle against cow vigilante groups](/category/fight-gau-rakshaks/ "Struggle against cow vigilante groups")[Farmers' Rights Convention](/category/farmers-rights-convention/ "Farmers' Rights Convention")[Farmers' Movement 2020-21](/category/farmer-movement-2020-21/ "Farmers' Movement 2020-21")[Delhi Long March](/category/delhi-long-march/ "Delhi Long March")[All India Kisan Sangharsh Samiti](/category/all-india-kisan-sangharsh-samiti/ "All India Kisan Sangharsh Samiti")[March to Parliament, November, 2017](/category/2017-11-march-to-parliament/ "March to Parliament, November, 2017")[Kisan Mukti Yatra, September, 2017](/category/2017-091-kisan-mukti-yatra/ "Kisan Mukti Yatra, September, 2017")[Nabanna March](/category/2017-05-nabanna-march/ "Nabanna March")[Bhoomi Adhikaar Andolan](/category/2017-00-land-struggles/ "Bhoomi Adhikaar Andolan")[Kisan Sangharsh Jatha, November, 2016](/category/2016-11-kisan-sangharsh-jatha/ "Kisan Sangharsh Jatha, November, 2016")[Western Ghats](/category/2015-01-western-ghats/ "Western Ghats")
+
+[Communist Party of India (Marxist)](http://www.cpim.org "Communist Party of India (Marxist)")[AIKS, Maharashtra](http://kisanmaharashtra.blogspot.com/ "AIKS, Maharashtra")[Telangana State Rythu Sangham](https://telanganarythu.com/ "Telangana State Rythu Sangham")
+
+[Communist Party of India (Marxist)](https://www.cpim.org/ "Communist Party of India (Marxist)")[Agriculture in News](/agriculture-in-news/ "Agriculture in News")[35th Conference](/category/35thconference/ "35th Conference")

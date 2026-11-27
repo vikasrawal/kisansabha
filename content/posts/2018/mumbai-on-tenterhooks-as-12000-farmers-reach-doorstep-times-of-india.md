@@ -1,0 +1,34 @@
+---
+title: "Mumbai on tenterhooks as 12,000 farmers reach doorstep | Times of India"
+date: "2018-03-11T10:52:18+05:30"
+lastmod: "2018-03-11T10:52:18+05:30"
+slug: "mumbai-on-tenterhooks-as-12000-farmers-reach-doorstep-times-of-india"
+aliases: ["/aiks/aiks-in-news/mumbai-on-tenterhooks-as-12000-farmers-reach-doorstep-times-of-india/"]
+author: "kisansabha"
+categories: ["aiks-in-news", "maharashtra-farmers-struggle"]
+summary: "Unmindful of the scorching heat, nearly 12,000 farmers walked 180km over more than four days and landed at Mumbai’s doorstep, Thane, on Saturday evening. On Sunday, they plan to march into Mumbai, where an equal number of farmers is expected…"
+---
+
+Unmindful of the scorching heat, nearly 12,000 farmers walked 180km over more than four days and landed at Mumbai’s doorstep, Thane, on Saturday evening. On Sunday, they plan to march into Mumbai, where an equal number of farmers is expected to join in. The farmers on Monday will troop into south Mumbai and gherao the Vidhan Bhavan to demand a complete loan waiver, remunerative prices for agricultural produce and implementation of Swaminathan Commission recommendations among others. The budget session is underway at the state legislature.
+
+While the city police have made elaborate security and traffic arrangements for Sunday as well as Monday, citizens could experience some inconvenience along the morcha route, especially since HSC, SSC, CBSE (Class X as well as XII), ICSE and ISC exams are underway. “There are currently no instructions but students must take care to leave earlier than usual depending on the situation on Monday morning,” said Subhash Borse, in-charge secretary of the state board’s Mumbai division.
+
+![image (2)](/media/2018/03/Master.jpg)
+
+The morcha caused massive snarls on roads connecting Thane and Mumbai to Nashik on Saturday. Several vehicles, including an ambulance, were stuck in snarls for many hours.
+
+The organisers claimed that by Saturday night, the number of protestors had swollen to 34,000. The police however maintained that the number was 12,000. For Saturday night, the protesters camped at the octroi naka yard near Mulund toll naka. While the police said the protestors, after marching into Mumbai on Sunday, will stay at Somaiyya Grounds for the night, the organizers said they could stay at Vikhroli.
+
+Ajit Nawale of the All India Kisan Sabha (AIKS), which is leading the rally, said thousands of farmers accompanied by their wives and parents have joined the cause. “Why would they suffer such a long and winding journey on foot, if their causes weren’t genuine,” he questioned, pointing towards the ‘red wave’ following him on the busy Nashik highway on Saturday afternoon. He said they were all here to present their charter of demands to the government.
+
+Babasaheb Bawiskar, an ageing farmer who is part of the rally that commenced in Nashik on Tuesday, said he has a huge family to fend for and hasn’t got any help from the government over the last few years. “I have been ailing and am unsure how I will be able to take care of my family in the coming days,” he said.
+
+Nawale said the resolute of these agrarians was visible as they continued to walk undeterred by the blisters and injuries on their feet. He said that villagers en route supplied the protestors with ration. One such villager in Bhiwandi said: “I can relate with the pain of the farmers as I see it on my husband’s face every year after a failed crop. We hope they seek a reply to all the hardships we have been facing over the last several years.”
+
+When told that the police planned to stop the protesters at Azad Maidan, Nawale said they will stage a satyagraha. “If we are stopped midway, we will sit down at the very same spot and stage a rasta roko. We are not going to stop till we confront the government. Mumbaikars could face inconvenience due to this on Monday,” he said.
+
+The Shiv Sena, a partner in the state government, and the MNS have extended their support to the rally. Senior Sena leader and PWD minister Eknath Shinde, who is also the guardian minister of Thane, met the protestors in Shahapur. “Shinde met us at the behest of Sena president Uddhav Thackeray. Abhijit Jadhav, an emissary of MNS chief Raj Thackeray, also met us. He got me in touch with the MNS chief over phone,” said Nawale.
+
+In Video: [Maharashtra: Thousands of farmers participate in march demanding complete loan waiver](https://timesofindia.indiatimes.com/videos/city/mumbai/maharashtra-thousands-of-farmers-participate-in-march-demanding-complete-loan-waiver/videoshow/63247192.cms)
+
+Source: *[mumbai farmers march: Mumbai on tenterhooks as 12,000 farmers reach doorstep \| Mumbai News – Times of India](https://timesofindia.indiatimes.com/city/mumbai/mumbai-on-tenterhooks-as-12000-farmers-reach-doorstep/articleshow/63251532.cms)*

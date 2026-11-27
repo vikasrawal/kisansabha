@@ -1,0 +1,83 @@
+{{ define "main" }}
+{{- $d := hugo.Data.home }}
+{{- $posts := where site.RegularPages "Section" "posts" }}
+<section class="hero">
+  <picture>
+    <source media="(max-width: 700px)" srcset="{{ partial "url.html" $d.hero.mobile }}">
+    <img src="{{ partial "url.html" $d.hero.desktop }}" alt="{{ $d.hero.alt }}" width="1531" height="326">
+  </picture>
+</section>
+
+<div class="container home-row two-col">
+  <section>
+    <h2 class="home-heading">Movement Updates</h2>
+    <div class="update-grid">
+      {{- range first 4 (where $posts "Params.categories" "intersect" (slice $d.updates_category)) }}
+      <article class="update">
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <p>{{ .Summary | plainify | truncate 140 }}</p>
+      </article>
+      {{- end }}
+    </div>
+    <p><a class="btn" href="/category/{{ $d.updates_category }}/">More updates</a></p>
+  </section>
+  <section>
+    <div class="about-box">{{ $d.about }}</div>
+    <h2 class="home-heading">Press Releases</h2>
+    {{- range first 1 (where $posts "Params.categories" "intersect" (slice $d.press_category)) }}
+    <article class="press">
+      {{- with .Params.image }}<a href="{{ $.RelPermalink }}"><img src="{{ partial "url.html" . }}" alt="" loading="lazy"></a>{{ end }}
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <time>{{ .Date.Format "January 2, 2006" }}</time>
+      <p>{{ .Summary | plainify | truncate 180 }}</p>
+      <a class="btn" href="{{ .RelPermalink }}">Read Full Text</a>
+    </article>
+    {{- end }}
+  </section>
+</div>
+
+<div class="band dark">
+  <div class="container home-row three-col">
+    <section>
+      <h2 class="home-heading">Recent Publications</h2>
+      <div class="pub-slider" tabindex="0" aria-label="Recent publications">
+        {{- range $d.publications }}
+        <a href="{{ partial "url.html" .url }}"><img src="{{ partial "url.html" .img }}" alt="{{ .alt }}" loading="lazy"></a>
+        {{- end }}
+      </div>
+    </section>
+    <section class="video">
+      <div class="embed"><iframe src="{{ $d.video }}" title="AIKS video" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe></div>
+    </section>
+    <section>
+      <h2 class="home-heading">Follow AIKS</h2>
+      <ul class="follow">
+        <li><a href="{{ site.Params.twitter }}">Tweets by @KisanSabha</a></li>
+        <li><a href="{{ site.Params.facebook }}">AIKS on Facebook</a></li>
+        <li><a href="/index.xml">RSS feed</a></li>
+      </ul>
+    </section>
+  </div>
+</div>
+
+<div class="band dark struggles">
+  <div class="container">
+    <h2 class="home-heading center">Major Struggles Led by AIKS</h2>
+    <div class="struggle-buttons">
+      {{- range $d.struggles }}<a class="btn big" href="{{ .url }}">{{ .name }}</a>{{ end }}
+    </div>
+  </div>
+</div>
+
+<div class="container home-row two-col">
+  <section>
+    <p class="lead">{{ $d.units }}</p>
+    <p class="lead">{{ $d.office }}</p>
+    <p><a class="btn" href="/contact/">Contact</a></p>
+  </section>
+  <section>
+    <h2 class="home-heading">Visit us</h2>
+    <div class="embed map"><iframe src="{{ $d.map }}" title="Map: All India Kisan Sabha office" loading="lazy"></iframe></div>
+  </section>
+</div>
+{{ end }}

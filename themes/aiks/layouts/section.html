@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ partial "page-header.html" (dict "title" "All posts" "crumbs" (slice (dict "name" "All posts"))) }}
+<div class="container with-sidebar">
+  <div class="archive">
+    <div class="cards">{{ range .Paginator.Pages }}{{ partial "card.html" . }}{{ end }}</div>
+    {{ partial "pagination.html" . }}
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

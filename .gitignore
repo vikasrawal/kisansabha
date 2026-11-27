@@ -1,0 +1,5 @@
+public/
+resources/
+.hugo_build.lock
+# documents are published as GitHub release assets, not committed
+files/

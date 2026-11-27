@@ -1,0 +1,9 @@
+<footer id="site-footer">
+  <div class="container footer-inner">
+    <div class="copyright">&copy; {{ now.Year }} <a href="/">{{ site.Title }}</a></div>
+    <ul class="footer-menu">
+      {{- range site.Menus.footer }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
+    </ul>
+  </div>
+</footer>
+<a href="#" id="scroll-top" aria-label="Back to top">&uarr;</a>

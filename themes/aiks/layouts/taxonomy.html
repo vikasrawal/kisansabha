@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ partial "page-header.html" (dict "title" .Title "crumbs" (slice (dict "name" .Title))) }}
+<div class="container narrow">
+  <ul class="term-list">
+    {{- range .Data.Terms.ByCount }}
+    <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> <span class="count">{{ .Count }}</span></li>
+    {{- end }}
+  </ul>
+</div>
+{{ end }}

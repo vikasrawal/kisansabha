@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ partial "page-header.html" (dict "title" "Search" "crumbs" (slice (dict "name" "Search"))) }}
+<div class="container narrow">
+  <form class="search-form" role="search" onsubmit="return false">
+    <input type="search" id="search-input" name="q" placeholder="Search posts…" aria-label="Search posts" autofocus>
+  </form>
+  <p id="search-status" class="meta"></p>
+  <ol id="search-results" class="search-results"></ol>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js" integrity="sha256-42IbU8t3tOwwbexB7ZVRHm3YDRf65aBPPjRtIUufj5I=" crossorigin="anonymous" defer></script>
+{{ end }}

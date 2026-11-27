@@ -1,0 +1,41 @@
+{{ define "main" }}
+{{- $cat := index (.GetTerms "categories") 0 }}
+{{- $crumbs := slice }}
+{{- with $cat }}{{ $crumbs = $crumbs | append (dict "name" .LinkTitle "url" .RelPermalink) }}{{ end }}
+{{- $crumbs = $crumbs | append (dict "name" .Title) }}
+{{ partial "page-header.html" (dict "title" (cond (ne $cat nil) $cat.LinkTitle .Title) "crumbs" $crumbs) }}
+<div class="container with-sidebar">
+  <article class="post">
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{ partial "meta.html" . }}
+    <div class="entry">{{ partial "content.html" . }}</div>
+    {{- with .GetTerms "tags" }}
+    <p class="tags">Tags: {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}</p>
+    {{- end }}
+    <div class="share">
+      Share:
+      <a href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink | urlquery }}" rel="noopener" target="_blank">Facebook</a>
+      <a href="https://twitter.com/intent/tweet?url={{ .Permalink | urlquery }}&text={{ .Title | urlquery }}" rel="noopener" target="_blank">X / Twitter</a>
+      <a href="https://wa.me/?text={{ printf "%s %s" .Title .Permalink | urlquery }}" rel="noopener" target="_blank">WhatsApp</a>
+    </div>
+    <nav class="post-nav">
+      {{- with .NextInSection }}<a class="prev" href="{{ .RelPermalink }}">&laquo; {{ .Title }}</a>{{ end }}
+      {{- with .PrevInSection }}<a class="next" href="{{ .RelPermalink }}">{{ .Title }} &raquo;</a>{{ end }}
+    </nav>
+    {{- $related := site.RegularPages.Related . | first 3 }}
+    {{- with $related }}
+    <section class="related">
+      <h2>Related Posts</h2>
+      <div class="grid-3">{{ range . }}
+        <a class="related-item" href="{{ .RelPermalink }}">
+          {{- with .Params.image }}<img src="{{ partial "url.html" . }}" alt="" loading="lazy">{{ end }}
+          <span class="related-title">{{ .Title }}</span>
+          <time>{{ .Date.Format "2 January, 2006" }}</time>
+        </a>{{ end }}
+      </div>
+    </section>
+    {{- end }}
+  </article>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}

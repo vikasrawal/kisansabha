@@ -1,0 +1,6 @@
+{{ define "main" }}
+{{ partial "page-header.html" (dict "title" "Page not found" "crumbs" (slice (dict "name" "404"))) }}
+<div class="container narrow">
+  <p>Sorry, that page could not be found. Try the <a href="/search/">search</a> or go back to the <a href="/">homepage</a>.</p>
+</div>
+{{ end }}

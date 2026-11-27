@@ -1,0 +1,7 @@
+User-agent: *
+{{- if in site.BaseURL "kisansabha.org" }}
+Disallow:
+Sitemap: {{ "sitemap.xml" | absURL }}
+{{- else }}
+Disallow: /
+{{- end }}

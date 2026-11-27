@@ -1,0 +1,105 @@
+baseURL = "https://kisansabha.org/"
+locale = "en-IN"
+title = "All India Kisan Sabha"
+theme = "aiks"
+timeZone = "Asia/Kolkata"
+enableRobotsTXT = true
+summaryLength = 40
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[permalinks.page]
+  posts = "/:year/:month/:slug/"
+[permalinks.term]
+  categories = "/category/:slug/"
+  tags = "/tag/:slug/"
+
+[params]
+  # Leave empty to serve media from this site (/media/...). If media later moves to
+  # a separate host (e.g. Cloudflare R2), set e.g. "https://media.kisansabha.org"
+  # and upload static/media/ there; every /media/ link is rewritten at build time.
+  mediaBase = ""
+  # PDFs and e-books are not part of the site: they are GitHub release assets.
+  # Content links to them as /files/<name>; this is where those links point.
+  filesBase = "https://github.com/vikasrawal/vikasrawal.github.io/releases/download/documents"
+  description = "All India Kisan Sabha (AIKS) is the largest peasant organisation of India."
+  logo = "/media/2017/03/aikslogo2-1.jpg"
+  facebook = "https://www.facebook.com/KisanSabha.org/"
+  twitter = "https://twitter.com/KisanSabha"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML"]
+  term = ["HTML", "RSS"]
+
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = true
+
+[menus]
+  [[menus.main]]
+    name = "History"
+    url = "/history/"
+    weight = 1
+  [[menus.main]]
+    name = "Constitution"
+    url = "/constitution/"
+    weight = 2
+  [[menus.main]]
+    name = "Leadership"
+    url = "/leadership/"
+    weight = 3
+  [[menus.main]]
+    name = "Library"
+    url = "/library/"
+    weight = 4
+  [[menus.main]]
+    name = "Magazine"
+    url = "/peasant-struggle/"
+    weight = 5
+  [[menus.main]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 6
+
+  [[menus.footer]]
+    name = "Communist Party of India (Marxist)"
+    url = "https://www.cpim.org/"
+    weight = 1
+  [[menus.footer]]
+    name = "Agriculture in News"
+    url = "/agriculture-in-news/"
+    weight = 2
+  [[menus.footer]]
+    name = "35th Conference"
+    url = "/category/35thconference/"
+    weight = 3
+
+  [[menus.sidebar]]
+    name = "Communist Party of India (Marxist)"
+    url = "https://www.cpim.org/"
+    weight = 1
+  [[menus.sidebar]]
+    name = "Agriculture in News"
+    url = "/agriculture-in-news/"
+    weight = 2
+  [[menus.sidebar]]
+    name = "35th Conference"
+    url = "/category/35thconference/"
+    weight = 3
+
+  [[menus.fraternal]]
+    name = "AIKS, Maharashtra"
+    url = "http://kisanmaharashtra.blogspot.com/"
+    weight = 1
+  [[menus.fraternal]]
+    name = "Telangana State Rythu Sangham"
+    url = "https://telanganarythu.com/"
+    weight = 2

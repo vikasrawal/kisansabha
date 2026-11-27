@@ -1,0 +1,10 @@
+{{- /* context: dict "title" "crumbs" (slice of dict name/url) */ -}}
+<header class="page-header">
+  <div class="container">
+    <h1 class="page-title">{{ .title }}</h1>
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      {{- range .crumbs }} <span class="sep">&rsaquo;</span> {{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}<span>{{ .name }}</span>{{ end }}{{ end }}
+    </nav>
+  </div>
+</header>

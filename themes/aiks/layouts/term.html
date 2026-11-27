@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{- $crumbs := slice }}
+{{- with .Params.parent }}{{ with site.GetPage (printf "/categories/%s" .) }}{{ $crumbs = $crumbs | append (dict "name" .Title "url" .RelPermalink) }}{{ end }}{{ end }}
+{{- $crumbs = $crumbs | append (dict "name" .Title) }}
+{{ partial "page-header.html" (dict "title" .Title "crumbs" $crumbs) }}
+<div class="container with-sidebar">
+  <div class="archive">
+    {{- with .Description }}<p class="archive-desc">{{ . }}</p>{{ end }}
+    {{- $children := slice }}
+    {{- $me := .Data.Term }}
+    {{- range site.Taxonomies.categories }}{{ with .Page }}{{ if eq .Params.parent $me }}{{ $children = $children | append . }}{{ end }}{{ end }}{{ end }}
+    {{- with $children }}
+    <ul class="subcats">{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+    {{- end }}
+    <div class="cards">
+      {{- range .Paginator.Pages }}{{ partial "card.html" . }}{{ end }}
+    </div>
+    {{ partial "pagination.html" . }}
+  </div>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}
