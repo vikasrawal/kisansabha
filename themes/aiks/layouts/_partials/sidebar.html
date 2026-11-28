@@ -1,5 +1,5 @@
 <aside class="sidebar">
-  <form class="sidebar-search" action="/search/" role="search">
+  <form class="sidebar-search" action="{{ partial "url.html" "/search/" }}" role="search">
     <input type="search" name="q" placeholder="Search…" aria-label="Search">
     <button type="submit">Search</button>
   </form>
@@ -9,11 +9,11 @@
   </section>
   <section class="widget">
     <h2 class="widget-title">Other views</h2>
-    <ul>{{ range site.Menus.sidebar }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}</ul>
+    <ul>{{ range site.Menus.sidebar }}<li><a href="{{ partial "url.html" .URL }}">{{ .Name }}</a></li>{{ end }}</ul>
   </section>
   <section class="widget">
     <h2 class="widget-title">Fraternal organisations</h2>
-    <ul>{{ range site.Menus.fraternal }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}</ul>
+    <ul>{{ range site.Menus.fraternal }}<li><a href="{{ partial "url.html" .URL }}">{{ .Name }}</a></li>{{ end }}</ul>
   </section>
   <section class="widget">
     <h2 class="widget-title">Follow AIKS</h2>

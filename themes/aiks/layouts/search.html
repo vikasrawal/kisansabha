@@ -2,7 +2,7 @@
 {{ partial "page-header.html" (dict "title" "Search" "crumbs" (slice (dict "name" "Search"))) }}
 <div class="container narrow">
   <form class="search-form" role="search" onsubmit="return false">
-    <input type="search" id="search-input" name="q" placeholder="Search posts…" aria-label="Search posts" autofocus>
+    <input type="search" id="search-input" data-index="{{ partial "url.html" "/index.json" }}" name="q" placeholder="Search posts…" aria-label="Search posts" autofocus>
   </form>
   <p id="search-status" class="meta"></p>
   <ol id="search-results" class="search-results"></ol>

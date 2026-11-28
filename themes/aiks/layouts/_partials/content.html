@@ -1,5 +1,10 @@
-{{- /* Page content with /media/ and /files/ links pointed at their configured hosts. */ -}}
+{{- /* Page content with site links resolved like partial "url.html":
+       /media/ and /files/ to their configured hosts, other root-relative links
+       prefixed with the baseURL's path (for sub-folder deployments). */ -}}
 {{- $c := string .Content }}
 {{- with site.Params.mediaBase }}{{ $c = replaceRE `(src|href|poster)="/media/` (printf `${1}="%s/media/` .) $c }}{{ end }}
 {{- with site.Params.filesBase }}{{ $c = replaceRE `(src|href)="/files/` (printf `${1}="%s/` .) $c }}{{ end }}
+{{- with strings.TrimSuffix "/" (urls.Parse site.BaseURL).Path }}
+  {{- $c = replaceRE `(src|href|poster|action)="/([^/"])` (printf `${1}="%s/${2}` .) $c }}
+{{- end }}
 {{- return ($c | safeHTML) }}

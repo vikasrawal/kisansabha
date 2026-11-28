@@ -2,7 +2,7 @@
 # Upload everything in files/ as assets of the "documents" GitHub release.
 # Existing assets with the same name are replaced. Usage: sh tools/upload_documents.sh [owner/repo]
 set -eu
-REPO="${1:-vikasrawal/vikasrawal.github.io}"
+REPO="${1:-vikasrawal/kisansabha}"
 TAG=documents
 cd "$(dirname "$0")/.."
 if ! gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then

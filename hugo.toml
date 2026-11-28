@@ -26,7 +26,7 @@ summaryLength = 40
   mediaBase = ""
   # PDFs and e-books are not part of the site: they are GitHub release assets.
   # Content links to them as /files/<name>; this is where those links point.
-  filesBase = "https://github.com/vikasrawal/vikasrawal.github.io/releases/download/documents"
+  filesBase = "https://github.com/vikasrawal/kisansabha/releases/download/documents"
   description = "All India Kisan Sabha (AIKS) is the largest peasant organisation of India."
   logo = "/media/2017/03/aikslogo2-1.jpg"
   facebook = "https://www.facebook.com/KisanSabha.org/"

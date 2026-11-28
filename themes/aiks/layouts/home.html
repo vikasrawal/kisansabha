@@ -19,7 +19,7 @@
       </article>
       {{- end }}
     </div>
-    <p><a class="btn" href="/category/{{ $d.updates_category }}/">More updates</a></p>
+    <p><a class="btn" href="{{ partial "url.html" (printf "/category/%s/" $d.updates_category) }}">More updates</a></p>
   </section>
   <section>
     <div class="about-box">{{ $d.about }}</div>
@@ -54,7 +54,7 @@
       <ul class="follow">
         <li><a href="{{ site.Params.twitter }}">Tweets by @KisanSabha</a></li>
         <li><a href="{{ site.Params.facebook }}">AIKS on Facebook</a></li>
-        <li><a href="/index.xml">RSS feed</a></li>
+        <li><a href="{{ partial "url.html" "/index.xml" }}">RSS feed</a></li>
       </ul>
     </section>
   </div>
@@ -64,7 +64,7 @@
   <div class="container">
     <h2 class="home-heading center">Major Struggles Led by AIKS</h2>
     <div class="struggle-buttons">
-      {{- range $d.struggles }}<a class="btn big" href="{{ .url }}">{{ .name }}</a>{{ end }}
+      {{- range $d.struggles }}<a class="btn big" href="{{ partial "url.html" .url }}">{{ .name }}</a>{{ end }}
     </div>
   </div>
 </div>
@@ -73,7 +73,7 @@
   <section>
     <p class="lead">{{ $d.units }}</p>
     <p class="lead">{{ $d.office }}</p>
-    <p><a class="btn" href="/contact/">Contact</a></p>
+    <p><a class="btn" href="{{ partial "url.html" "/contact/" }}">Contact</a></p>
   </section>
   <section>
     <h2 class="home-heading">Visit us</h2>

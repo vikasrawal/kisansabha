@@ -1,5 +1,12 @@
-{{- /* Resolve a single /media/ or /files/ path to its configured host. */ -}}
+{{- /* Resolve a site path for output:
+       /media/... -> params.mediaBase (if set)
+       /files/... -> params.filesBase (if set)
+       any other root-relative path -> prefixed with the baseURL's path, so the site
+       also works from a sub-folder such as https://user.github.io/kisansabha/ */ -}}
 {{- $u := . }}
-{{- if and (hasPrefix $u "/media/") site.Params.mediaBase }}{{ $u = printf "%s%s" site.Params.mediaBase $u }}{{ end }}
-{{- if and (hasPrefix $u "/files/") site.Params.filesBase }}{{ $u = printf "%s/%s" site.Params.filesBase (strings.TrimPrefix "/files/" $u) }}{{ end }}
+{{- $base := strings.TrimSuffix "/" (urls.Parse site.BaseURL).Path }}
+{{- if and (hasPrefix $u "/media/") site.Params.mediaBase }}{{ $u = printf "%s%s" site.Params.mediaBase $u }}
+{{- else if and (hasPrefix $u "/files/") site.Params.filesBase }}{{ $u = printf "%s/%s" site.Params.filesBase (strings.TrimPrefix "/files/" $u) }}
+{{- else if and $base (hasPrefix $u "/") (not (hasPrefix $u "//")) (not (hasPrefix $u (printf "%s/" $base))) }}{{ $u = printf "%s%s" $base $u }}
+{{- end }}
 {{- return $u }}

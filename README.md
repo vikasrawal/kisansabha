@@ -84,12 +84,12 @@ When the images outgrow GitHub Pages:
 
 ### Going live on kisansabha.org
 
-The test deployment is `https://vikasrawal.github.io/`. Test builds are marked `noindex` and `robots.txt` blocks crawlers, so the copy doesn't compete with the real site in search results.
+The test deployment is `https://vikasrawal.github.io/kisansabha/`. The site works from a sub-folder because every root-relative link is prefixed with the base URL's path at build time (`partial "url.html"` in templates, `partial "content.html"` for page content). Test builds are marked `noindex` and `robots.txt` blocks crawlers, so the copy doesn't compete with the real site in search results.
 
 To switch over:
 
 1. **Custom domain:** in the repository settings under Pages, set the custom domain to `kisansabha.org`.
-2. **DNS:** point the domain at GitHub Pages: `A` records for `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`, and a `CNAME` for `www` to `vikasrawal.github.io`. Remove the old hosting records.
+2. **DNS:** point the domain at GitHub Pages: `A` records for `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`, and a `CNAME` for `www` to `vikasrawal.github.io`. A custom domain serves the site at the root, so the `/kisansabha/` prefix disappears automatically. Remove the old hosting records.
 3. **HTTPS:** tick "Enforce HTTPS" once the certificate has been issued.
 4. **Search engines:** the workflow builds with the Pages URL as base URL. Once that is `https://kisansabha.org/`, `noindex` disappears automatically.
 
@@ -108,7 +108,7 @@ The migration scripts are in `tools/`. Requirements: Python 3 with `requests`, `
 python3 -I tools/fetch.py ../kisansabha-archive/_scrape                       # re-download JSON + snapshots
 python3 -I tools/media.py ../kisansabha-archive/_scrape ../kisansabha-archive # re-download uploads (resumable)
 python3 -I tools/convert.py ../kisansabha-archive .                           # regenerate content/, static/media/, files/
-python3 -I tools/checklinks.py public                                         # after a build: every internal link must resolve
+python3 -I tools/checklinks.py public [--base /kisansabha]                    # after a build: every internal link must resolve
 ```
 
 > ⚠️ `convert.py` regenerates `content/posts`, `content/categories`, `content/tags`, the page files, `static/media` and `files/`. **Once the site is edited by hand, don't run it again.**

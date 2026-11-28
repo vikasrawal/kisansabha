@@ -32,7 +32,7 @@
   if (params.get('q')) input.value = params.get('q');
   status.textContent = 'Loading index…';
   window.addEventListener('load', function () {
-    fetch('/index.json').then(function (r) { return r.json(); }).then(function (data) {
+    fetch(input.getAttribute('data-index') || '/index.json').then(function (r) { return r.json(); }).then(function (data) {
       if (typeof Fuse === 'undefined') { status.textContent = 'Search library failed to load.'; return; }
       fuse = new Fuse(data, { keys: [{ name: 't', weight: 3 }, { name: 's', weight: 1 }], threshold: 0.35, ignoreLocation: true, minMatchCharLength: 2 });
       status.textContent = '';

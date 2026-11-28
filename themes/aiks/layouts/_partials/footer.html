@@ -1,8 +1,8 @@
 <footer id="site-footer">
   <div class="container footer-inner">
-    <div class="copyright">&copy; {{ now.Year }} <a href="/">{{ site.Title }}</a></div>
+    <div class="copyright">&copy; {{ now.Year }} <a href="{{ partial "url.html" "/" }}">{{ site.Title }}</a></div>
     <ul class="footer-menu">
-      {{- range site.Menus.footer }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
+      {{- range site.Menus.footer }}<li><a href="{{ partial "url.html" .URL }}">{{ .Name }}</a></li>{{ end }}
     </ul>
   </div>
 </footer>
