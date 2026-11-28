@@ -4,7 +4,7 @@ The website of the All India Kisan Sabha as a static site built with [Hugo](http
 
 | | |
 |---|---|
-| Posts | 1,413 (27 spam posts from the hacked WordPress site removed) |
+| Posts | 1,413 |
 | Pages | History, Constitution, Leadership, Library, Magazine, Contact, Documents, Agriculture in News, Struggles and Movements, Documents of the 32nd Conference |
 | Taxonomies | 69 categories, 101 tags |
 | Media | 2,834 images and videos in `static/media/` (about 0.5 GB, optimised to ≤1600 px) |
