@@ -1,0 +1,214 @@
+# Pages CMS configuration (https://pagescms.org/docs/configuration/)
+# Editors use https://app.pagescms.org with their GitHub account; every save is a
+# commit to main, which rebuilds and redeploys the site automatically.
+
+media:
+  - name: images
+    label: Images & videos
+    input: static/media
+    output: /media
+    categories: [image, video]
+    rename: safe
+
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: content/posts
+    subfolders: true
+    format: yaml-frontmatter
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date, title]
+      search: [title, summary]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+      - name: categories
+        label: Categories
+        type: select
+        options:
+          multiple: true
+          values:
+            - { name: "34th-conference", label: "34th Conference" }
+            - { name: "35thconference", label: "35th Conference" }
+            - { name: "agriculture-in-the-news", label: "Agriculture in the News" }
+            - { name: "aikc-meeting", label: "AIKC Meeting" }
+            - { name: "aiks", label: "AIKS" }
+            - { name: "aiks-in-news", label: "AIKS in News" }
+            - { name: "all-india-kisan-sangharsh-samiti", label: "All India Kisan Sangharsh Samiti" }
+            - { name: "2017-00-land-struggles", label: "Bhoomi Adhikaar Andolan" }
+            - { name: "ckc-meeting", label: "CKC Meeting" }
+            - { name: "issues-and-policies", label: "Condition of Peasantry and Policy Issues" }
+            - { name: "conference-documents", label: "Conference Documents" }
+            - { name: "conferences", label: "Conferences" }
+            - { name: "constitution", label: "Constitution" }
+            - { name: "current", label: "Current" }
+            - { name: "delhi-long-march", label: "Delhi Long March" }
+            - { name: "farmer-movement-2020-21", label: "Farmers' Movement 2020-21" }
+            - { name: "farmers-rights-convention", label: "Farmers' Rights Convention" }
+            - { name: "forest-rights-act", label: "Forest Rights Act" }
+            - { name: "government-reports-and-documents", label: "Government Reports and Documents" }
+            - { name: "haqkiawaaz", label: "HaqKiAwaaz" }
+            - { name: "himachal-pradesh", label: "Himachal Pradesh Kisan Struggle" }
+            - { name: "issues-and-policies-aiks", label: "Issues and Policies" }
+            - { name: "ix-conference", label: "IX Conference" }
+            - { name: "jail-bharo", label: "Jail Bharo 2018" }
+            - { name: "jan-ekta-jan-adhikaar-andolan", label: "Jan Ekta Jan Adhikaar Andolan" }
+            - { name: "kisan-mukti-march", label: "Kisan Mukti March" }
+            - { name: "2017-091-kisan-mukti-yatra", label: "Kisan Mukti Yatra, September, 2017" }
+            - { name: "2016-11-kisan-sangharsh-jatha", label: "Kisan Sangharsh Jatha, November, 2016" }
+            - { name: "maharashtra-farmers-struggle", label: "Maharashtra Farmers' Struggle" }
+            - { name: "2017-11-march-to-parliament", label: "March to Parliament, November, 2017" }
+            - { name: "sep-5-2018", label: "Mazdoor Kisan Sangharsh Rally" }
+            - { name: "sep-5-2018-media-gallery", label: "Mazdoor Kisan Sangharsh Rally: Media Gallery" }
+            - { name: "movements-and-struggles", label: "Movements and Struggles" }
+            - { name: "2017-05-nabanna-march", label: "Nabanna March" }
+            - { name: "onwards-to-34th-conference", label: "Onwards to 34th Conference" }
+            - { name: "opinion", label: "Opinions" }
+            - { name: "other-documents", label: "Other documents" }
+            - { name: "press-releases", label: "Press Releases" }
+            - { name: "rajasthan-kisan-struggle", label: "Rajasthan Kisan Struggle" }
+            - { name: "resources", label: "Resources" }
+            - { name: "seminars", label: "Seminars, Workshops and Public Meetings" }
+            - { name: "singur-kisan-march", label: "Singur Kisan March" }
+            - { name: "struggle-against-2020-farm-bills", label: "Struggle against 2020 Farm Bills" }
+            - { name: "fight-gau-rakshaks", label: "Struggle against cow vigilante groups" }
+            - { name: "tripura", label: "Tripura" }
+            - { name: "uncategorized", label: "Uncategorized" }
+            - { name: "uttar-kanya-kisan-march", label: "Uttar Kanya Kisan March" }
+            - { name: "uttar-pradesh-kisan-struggles", label: "Uttar Pradesh Kisan Struggles" }
+            - { name: "vi-conference", label: "VI Conference" }
+            - { name: "vii-conference", label: "VII Conference" }
+            - { name: "viii-conference", label: "VIII Conference" }
+            - { name: "2015-01-western-ghats", label: "Western Ghats" }
+            - { name: "xii-conference", label: "XII Conference" }
+            - { name: "xiii-conference", label: "XIII Conference" }
+            - { name: "xiv-conference", label: "XIV Conference" }
+            - { name: "xix-conference", label: "XIX Conference" }
+            - { name: "xv-conference", label: "XV Conference" }
+            - { name: "xvi-conference", label: "XVI Conference" }
+            - { name: "xvii-conference", label: "XVII Conference" }
+            - { name: "xxii-conference", label: "XXII Conference" }
+            - { name: "xxiii-conference", label: "XXIII Conference" }
+            - { name: "xxiv-conference", label: "XXIV Conference" }
+            - { name: "xxix-conference", label: "XXIX Conference" }
+            - { name: "xxv-conference", label: "XXV Conference" }
+            - { name: "xxviii-conference", label: "XXVIII Conference" }
+            - { name: "xxx-conference", label: "XXX Conference" }
+            - { name: "xxxi-conference", label: "XXXI Conference" }
+            - { name: "xxxii-conference", label: "XXXII Conference" }
+            - { name: "xxxiii-conference", label: "XXXIII Conference" }
+      - name: tags
+        label: Tags
+        type: string
+        list: true
+      - name: image
+        label: Featured image
+        description: Shown on listing cards and when the post is shared. Resize photos to about 1600px wide before uploading.
+        type: image
+        options:
+          media: images
+      - name: summary
+        label: Summary
+        description: One or two sentences shown in listings and search results.
+        type: text
+      - name: author
+        label: Author
+        type: string
+      - name: body
+        label: Text
+        type: rich-text
+        options:
+          format: markdown
+          media: images
+      # Kept so that saving an existing post never changes its URL or drops its redirects
+      - name: slug
+        label: URL slug
+        description: The last part of the post's URL. Leave empty for new posts (it is made from the title); do not change it on existing posts.
+        type: string
+      - name: aliases
+        label: Old URLs (redirects)
+        type: string
+        list: true
+        hidden: true
+      - name: lastmod
+        label: Last modified
+        type: date
+        hidden: true
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+
+  - name: pages
+    label: Pages
+    type: collection
+    path: content
+    format: yaml-frontmatter
+    exclude: [search.md, documents.md]
+    view:
+      fields: [title]
+      primary: title
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: text
+      - name: body
+        label: Text
+        type: rich-text
+        options:
+          format: markdown
+          media: images
+      - name: layout
+        type: string
+        hidden: true
+        default: static
+      - name: date
+        type: date
+        hidden: true
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+      - name: lastmod
+        type: date
+        hidden: true
+        options:
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+
+  - name: documents
+    label: Documents list
+    type: file
+    path: content/documents.md
+    format: yaml-frontmatter
+    fields:
+      - name: title
+        type: string
+      - name: description
+        type: text
+      - name: layout
+        type: string
+        hidden: true
+      - name: body
+        label: List of documents
+        description: "Upload the PDF to the 'documents' release on GitHub first, then link it here as /files/<file-name>.pdf"
+        type: code
+        options:
+          format: markdown
