@@ -1,0 +1,155 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+# Sveltia CMS configuration (https://sveltiacms.app/docs). The editor is at /admin/ on the site.
+# Sign in with a GitHub fine-grained token for this repository (Contents: Read and write).
+# Every save is a commit to main, which rebuilds and redeploys the site.
+
+backend:
+  name: github
+  repo: vikasrawal/kisansabha
+  branch: main
+  auth_methods: [token]
+
+media_folder: static/media
+public_folder: /media
+
+# Uploaded photos are resized in the browser before they are committed, to keep the
+# site well under GitHub Pages' 1 GB limit.
+media_libraries:
+  all:
+    transformations:
+      raster_image:
+        format: webp
+        quality: 80
+        width: 1600
+        height: 1600
+
+collections:
+  - name: posts
+    label: Posts
+    label_singular: Post
+    folder: content/posts
+    path: "{{year}}/{{slug}}"
+    format: yaml-frontmatter
+    create: true
+    summary: "{{title}}"
+    sortable_fields:
+      - { field: date, label: Date, default_sort: desc }
+      - title
+    view_groups:
+      - { label: Year, field: date, pattern: '^\d{4}' }
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: date, label: Date, widget: datetime, input_timezone: Asia/Kolkata }
+      - name: categories
+        label: Categories
+        widget: select
+        multiple: true
+        required: false
+        options:
+          - { label: "34th Conference", value: "34th-conference" }
+          - { label: "35th Conference", value: "35thconference" }
+          - { label: "Agriculture in the News", value: "agriculture-in-the-news" }
+          - { label: "AIKC Meeting", value: "aikc-meeting" }
+          - { label: "AIKS", value: "aiks" }
+          - { label: "AIKS in News", value: "aiks-in-news" }
+          - { label: "All India Kisan Sangharsh Samiti", value: "all-india-kisan-sangharsh-samiti" }
+          - { label: "Bhoomi Adhikaar Andolan", value: "2017-00-land-struggles" }
+          - { label: "CKC Meeting", value: "ckc-meeting" }
+          - { label: "Condition of Peasantry and Policy Issues", value: "issues-and-policies" }
+          - { label: "Conference Documents", value: "conference-documents" }
+          - { label: "Conferences", value: "conferences" }
+          - { label: "Constitution", value: "constitution" }
+          - { label: "Current", value: "current" }
+          - { label: "Delhi Long March", value: "delhi-long-march" }
+          - { label: "Farmers' Movement 2020-21", value: "farmer-movement-2020-21" }
+          - { label: "Farmers' Rights Convention", value: "farmers-rights-convention" }
+          - { label: "Forest Rights Act", value: "forest-rights-act" }
+          - { label: "Government Reports and Documents", value: "government-reports-and-documents" }
+          - { label: "HaqKiAwaaz", value: "haqkiawaaz" }
+          - { label: "Himachal Pradesh Kisan Struggle", value: "himachal-pradesh" }
+          - { label: "Issues and Policies", value: "issues-and-policies-aiks" }
+          - { label: "IX Conference", value: "ix-conference" }
+          - { label: "Jail Bharo 2018", value: "jail-bharo" }
+          - { label: "Jan Ekta Jan Adhikaar Andolan", value: "jan-ekta-jan-adhikaar-andolan" }
+          - { label: "Kisan Mukti March", value: "kisan-mukti-march" }
+          - { label: "Kisan Mukti Yatra, September, 2017", value: "2017-091-kisan-mukti-yatra" }
+          - { label: "Kisan Sangharsh Jatha, November, 2016", value: "2016-11-kisan-sangharsh-jatha" }
+          - { label: "Maharashtra Farmers' Struggle", value: "maharashtra-farmers-struggle" }
+          - { label: "March to Parliament, November, 2017", value: "2017-11-march-to-parliament" }
+          - { label: "Mazdoor Kisan Sangharsh Rally", value: "sep-5-2018" }
+          - { label: "Mazdoor Kisan Sangharsh Rally: Media Gallery", value: "sep-5-2018-media-gallery" }
+          - { label: "Movements and Struggles", value: "movements-and-struggles" }
+          - { label: "Nabanna March", value: "2017-05-nabanna-march" }
+          - { label: "Onwards to 34th Conference", value: "onwards-to-34th-conference" }
+          - { label: "Opinions", value: "opinion" }
+          - { label: "Other documents", value: "other-documents" }
+          - { label: "Press Releases", value: "press-releases" }
+          - { label: "Rajasthan Kisan Struggle", value: "rajasthan-kisan-struggle" }
+          - { label: "Resources", value: "resources" }
+          - { label: "Seminars, Workshops and Public Meetings", value: "seminars" }
+          - { label: "Singur Kisan March", value: "singur-kisan-march" }
+          - { label: "Struggle against 2020 Farm Bills", value: "struggle-against-2020-farm-bills" }
+          - { label: "Struggle against cow vigilante groups", value: "fight-gau-rakshaks" }
+          - { label: "Tripura", value: "tripura" }
+          - { label: "Uncategorized", value: "uncategorized" }
+          - { label: "Uttar Kanya Kisan March", value: "uttar-kanya-kisan-march" }
+          - { label: "Uttar Pradesh Kisan Struggles", value: "uttar-pradesh-kisan-struggles" }
+          - { label: "VI Conference", value: "vi-conference" }
+          - { label: "VII Conference", value: "vii-conference" }
+          - { label: "VIII Conference", value: "viii-conference" }
+          - { label: "Western Ghats", value: "2015-01-western-ghats" }
+          - { label: "XII Conference", value: "xii-conference" }
+          - { label: "XIII Conference", value: "xiii-conference" }
+          - { label: "XIV Conference", value: "xiv-conference" }
+          - { label: "XIX Conference", value: "xix-conference" }
+          - { label: "XV Conference", value: "xv-conference" }
+          - { label: "XVI Conference", value: "xvi-conference" }
+          - { label: "XVII Conference", value: "xvii-conference" }
+          - { label: "XXII Conference", value: "xxii-conference" }
+          - { label: "XXIII Conference", value: "xxiii-conference" }
+          - { label: "XXIV Conference", value: "xxiv-conference" }
+          - { label: "XXIX Conference", value: "xxix-conference" }
+          - { label: "XXV Conference", value: "xxv-conference" }
+          - { label: "XXVIII Conference", value: "xxviii-conference" }
+          - { label: "XXX Conference", value: "xxx-conference" }
+          - { label: "XXXI Conference", value: "xxxi-conference" }
+          - { label: "XXXII Conference", value: "xxxii-conference" }
+          - { label: "XXXIII Conference", value: "xxxiii-conference" }
+      - { name: tags, label: Tags, widget: list, required: false }
+      - name: image
+        label: Featured image
+        hint: Shown on listing cards and when the post is shared.
+        widget: image
+        required: false
+      - name: summary
+        label: Summary
+        hint: One or two sentences shown in listings and search results.
+        widget: text
+        required: false
+      - { name: author, label: Author, widget: string, required: false }
+      - name: body
+        label: Text
+        hint: Posts with embedded videos, YouTube or maps contain raw HTML; edit those in the Markdown (raw) mode.
+        widget: richtext
+        format: markdown
+        modes: [rich_text, raw]
+    # slug, aliases (old WordPress URLs) and lastmod are not listed here on purpose:
+    # Sveltia writes back front matter it does not manage unchanged.
+
+  - name: pages
+    label: Pages
+    label_singular: Page
+    folder: content
+    format: yaml-frontmatter
+    create: true
+    filter: { field: layout, value: static }
+    sortable_fields: [title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: description, label: Description, widget: text, required: false }
+      - name: body
+        label: Text
+        widget: richtext
+        format: markdown
+        modes: [rich_text, raw]
+      - { name: layout, widget: hidden, default: static }
